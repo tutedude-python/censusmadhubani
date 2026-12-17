@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css" onerror="this.onerror=null;this.href='styles.css'" />
 </head>
 <body>
   <!-- Top Cinematic Navigation -->
@@ -16,8 +16,8 @@
     <div class="container nav-inner">
       <a href="#overview" class="brand">
         <div class="brand-crest-pair" aria-hidden="true">
-          <img src="assets/madhubani-district-logo.jpg" alt="Madhubani District Emblem" class="crest-img" />
-          <img src="assets/nagar-nigam-madhubani-logo.jpg" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
+          <img src="assets/madhubani-district-logo.jpg" onerror="this.onerror=null;this.src='madhubani-district-logo.jpg'" alt="Madhubani District Emblem" class="crest-img" />
+          <img src="assets/nagar-nigam-madhubani-logo.jpg" onerror="this.onerror=null;this.src='nagar-nigam-madhubani-logo.jpg'" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
         </div>
         <div class="brand-text">
           <span class="brand-top" data-i18n="brandTop">Government of Bihar • District Administration</span>
@@ -116,7 +116,7 @@
 
         <!-- Official MHA Census 2027 Self-Enumeration Portal Banner -->
         <a class="se-banner-card" href="https://se.census.gov.in" target="_blank" rel="noopener noreferrer" title="Open Official Census 2027 Self-Enumeration Portal">
-          <img src="assets/census-2027-se-banner.jpg" alt="Ministry of Home Affairs — Census 2027 Phase Two Self-Enumeration Portal (se.census.gov.in)" loading="lazy" />
+          <img src="assets/census-2027-se-banner.jpg" onerror="this.onerror=null;this.src='census-2027-se-banner.jpg'" alt="Ministry of Home Affairs — Census 2027 Phase Two Self-Enumeration Portal (se.census.gov.in)" loading="lazy" />
         </a>
       </div>
     </section>
@@ -201,8 +201,8 @@
     <div class="container footer-inner">
       <div style="display:flex;align-items:center;gap:14px;">
         <div class="brand-crest-pair" aria-hidden="true">
-          <img src="assets/madhubani-district-logo.jpg" alt="Madhubani District Emblem" class="crest-img" />
-          <img src="assets/nagar-nigam-madhubani-logo.jpg" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
+          <img src="assets/madhubani-district-logo.jpg" onerror="this.onerror=null;this.src='madhubani-district-logo.jpg'" alt="Madhubani District Emblem" class="crest-img" />
+          <img src="assets/nagar-nigam-madhubani-logo.jpg" onerror="this.onerror=null;this.src='nagar-nigam-madhubani-logo.jpg'" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
         </div>
         <div>
           <strong class="footer-title" data-i18n="footerTitle">Census 2027 • Nagar Nigam Madhubani, Bihar</strong>
@@ -371,6 +371,8 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js"></script>
+  <script type="module">
+    import('./js/app.js').catch(() => import('./app.js'));
+  </script>
 </body>
 </html>

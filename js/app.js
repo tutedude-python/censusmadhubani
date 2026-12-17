@@ -13,6 +13,7 @@ const STORAGE_KEY = 'census_2027_madhubani_overrides_v1';
 const state = {
   lang: 'en',
   data: null,
+  isFlatRoot: false,
   activePhaseId: 'phase-2',
   activeCurriculumDay: 'Day 1',
   activeFilter: 'all',
@@ -21,6 +22,29 @@ const state = {
   lightboxItems: [],
   lightboxIndex: 0,
 };
+
+function resolveAssetPath(path = '') {
+  if (!path || typeof path !== 'string') return '';
+  if (state.isFlatRoot && path.startsWith('assets/')) {
+    return path.slice('assets/'.length);
+  }
+  return path;
+}
+
+async function fetchManifestData() {
+  try {
+    const resp = await fetch('data/census-data.json', { cache: 'no-store' });
+    if (resp.ok) {
+      state.isFlatRoot = false;
+      return await resp.json();
+    }
+  } catch {
+    // fallback to flat root
+  }
+  const flatResp = await fetch('census-data.json', { cache: 'no-store' });
+  state.isFlatRoot = true;
+  return await flatResp.json();
+}
 
 function t(key) {
   return TRANSLATIONS[state.lang]?.[key] || TRANSLATIONS.en[key] || key;
@@ -361,7 +385,7 @@ function renderJanUpyogi() {
 function getOfficerPortraitUrl(officer) {
   const fileId = extractDriveFileId(officer.photoDriveUrl || '');
   if (fileId) return buildDriveUrls(fileId).imageUrl;
-  if (officer.photoUrl) return officer.photoUrl;
+  if (officer.photoUrl) return resolveAssetPath(officer.photoUrl);
   return createCinematicPlaceholder({
     title: pick(officer.nameEn, officer.nameHi),
     subtitle: pick(officer.roleEn, officer.roleHi),
@@ -863,16 +887,14 @@ function bindEvents() {
 
   document.getElementById('resetLocalDataBtn').addEventListener('click', async () => {
     localStorage.removeItem(STORAGE_KEY);
-    const resp = await fetch('data/census-data.json', { cache: 'no-store' });
-    state.data = await resp.json();
+    state.data = await fetchManifestData();
     rerenderAll();
     populateOfficerEditor();
   });
 }
 
 async function init() {
-  const resp = await fetch('data/census-data.json', { cache: 'no-store' });
-  const baseData = await resp.json();
+  const baseData = await fetchManifestData();
   const overrides = loadOverrides();
   state.data = overrides || baseData;
 
