@@ -1,0 +1,12 @@
+{
+  "name": "census-2027-nagar-nigam-madhubani",
+  "version": "1.0.0",
+  "description": "Official-grade cinematic portfolio for Census 2027 operations, Nagar Nigam Madhubani, Jan Upyogi Karya, and District Leadership with Google Drive media streaming.",
+  "private": true,
+  "scripts": {
+    "dev": "py dev-server.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

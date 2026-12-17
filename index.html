@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Census 2027 — Nagar Nigam Madhubani | Official Chronicle & Media Portfolio</title>
+  <meta name="description" content="Official-grade digital chronicle of Census 2027 operations at Nagar Nigam Madhubani — training, kit distribution, Jan Upyogi Karya, District Leadership & Google Drive cinematic gallery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Cinematic Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#overview" class="brand">
+        <div class="brand-crest-pair" aria-hidden="true">
+          <img src="assets/madhubani-district-logo.jpg" alt="Madhubani District Emblem" class="crest-img" />
+          <img src="assets/nagar-nigam-madhubani-logo.jpg" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-top" data-i18n="brandTop">Government of Bihar • District Administration</span>
+          <strong class="brand-main" data-i18n="brandMain">Census 2027 — Nagar Nigam Madhubani</strong>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview" data-i18n="navOverview">Overview</a>
+        <a href="#phases" data-i18n="navPhases">Phases</a>
+        <a href="#jan-upyogi" data-i18n="navJanUpyogi">Jan Upyogi Karya</a>
+        <a href="#officers" data-i18n="navOfficers">Officers</a>
+        <a href="#gallery" data-i18n="navGallery">Cinematic Reel</a>
+        <a href="#portals" data-i18n="navPortals">Portals &amp; Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" title="Switch English / हिन्दी">
+          <span class="lang-pill active" data-lang="en">EN</span>
+          <span class="lang-pill" data-lang="hi">हिं</span>
+        </button>
+        <button class="btn-drive-sync" id="openDriveStudioBtn" type="button">
+          <span class="drive-dot" id="driveStatusDot"></span>
+          <span data-i18n="btnDriveConnect">Google Drive Sync</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="overview">
+      <div class="hero-mithila-bg" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">Official Digital Chronicle • 45 Wards • Madhubani</span>
+          </div>
+          <h1 class="hero-title" data-i18n="heroTitle">
+            Documenting Every Household, Every Hand, Every Milestone.
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            From foundational ward mapping and intensive digital training to transparent kit distribution (lena-dena), public-welfare works, and field leadership — experience Census 2027 of Nagar Nigam Madhubani streamed directly from Google Drive.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn-primary-gold" id="watchHeroReelBtn" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-i18n="heroCtaReel">Watch Journey Reel</span>
+            </button>
+            <a class="btn-secondary-glass" href="#phases" data-i18n="heroCtaPhases">Explore All Phases</a>
+          </div>
+          <div class="hero-drive-strip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 19h7l5-9 5 9h3L12 2z"/></svg>
+            <span data-i18n="heroDriveNote">Zero-Bloat Architecture: All HD Photos & Documentary Videos stream directly from Google Drive.</span>
+          </div>
+        </div>
+
+        <div class="hero-cinema-card" id="heroCinemaCard">
+          <div class="cinema-frame" id="heroCinemaPreview">
+            <!-- Dynamically populated by app.js -->
+          </div>
+          <div class="cinema-card-footer">
+            <div>
+              <span class="cinema-kicker">CENSUS 2027 DOCUMENTARY STREAM</span>
+              <strong id="heroReelTitle">Nagar Nigam Madhubani • Operations & Field Reel</strong>
+            </div>
+            <span class="drive-status-badge" id="driveStatusBadge">Manifest Ready</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="container">
+        <div class="stats-bar" id="statsBar"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Phase-by-Phase Journey -->
+    <section class="section-light phases-section" id="phases">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="secPhasesEyebrow">Chronological Operations</span>
+          <h2 class="section-title" data-i18n="secPhasesTitle">From Starting Phase to Field Execution</h2>
+          <p class="section-desc" data-i18n="secPhasesDesc">
+            Track every stage of Census 2027 across Nagar Nigam Madhubani — from Charge Office setup, multi-tier trainings, material distribution & return (लेना-देना), to live enumeration.
+          </p>
+        </div>
+
+        <div class="phase-selector-rail" id="phaseSelectorRail" role="tablist" aria-label="Census Phases"></div>
+        <div class="phase-stage" id="phaseStage"></div>
+
+        <!-- Phase-II Official Training Materials (Day 1-3 PPTX Decks) -->
+        <div class="curriculum-box" id="trainingCurriculumBox"></div>
+
+        <!-- Official MHA Census 2027 Self-Enumeration Portal Banner -->
+        <a class="se-banner-card" href="https://se.census.gov.in" target="_blank" rel="noopener noreferrer" title="Open Official Census 2027 Self-Enumeration Portal">
+          <img src="assets/census-2027-se-banner.jpg" alt="Ministry of Home Affairs — Census 2027 Phase Two Self-Enumeration Portal (se.census.gov.in)" loading="lazy" />
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 3: Jan Upyogi Karya -->
+    <section class="section-ivory welfare-section" id="jan-upyogi">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="secJanEyebrow">District Transformation</span>
+          <h2 class="section-title" data-i18n="secJanTitle">Jan Upyogi Karya (Public Utility Works)</h2>
+          <p class="section-desc" data-i18n="secJanDesc">
+            Alongside Census 2027, explore the impactful civic, environmental, infrastructure, and digital-governance initiatives delivered for the citizens of Madhubani.
+          </p>
+        </div>
+
+        <div class="welfare-grid" id="welfareGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: District Leadership & Officers -->
+    <section class="section-dark officers-section" id="officers">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <span class="eyebrow eyebrow-gold" data-i18n="secOfficersEyebrow">Command & Field Force</span>
+          <h2 class="section-title" data-i18n="secOfficersTitle">District Magistrate & Census Leadership</h2>
+          <p class="section-desc" data-i18n="secOfficersDesc">
+            Meet the District Magistrate, Municipal Commissioner, Nodal & Charge Officers, Master Trainers, and Enumerators leading Census 2027 and district welfare works.
+          </p>
+        </div>
+
+        <div class="officers-apex-grid" id="officersApexGrid"></div>
+        <div class="officers-team-grid" id="officersTeamGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Cinematic Photo & Video Gallery -->
+    <section class="section-cinema gallery-section" id="gallery">
+      <div class="container">
+        <div class="gallery-top-bar">
+          <div class="section-header section-header-dark" style="margin-bottom:0">
+            <span class="eyebrow eyebrow-gold" data-i18n="secGalleryEyebrow">Cinematic Archive</span>
+            <h2 class="section-title" data-i18n="secGalleryTitle">Photos, Training Clips & Documentary Moments</h2>
+            <p class="section-desc" data-i18n="secGalleryDesc">
+              Every frame fetched directly from Google Drive folders — browse HD photographs and stream cinematic videos without any hosting storage bottleneck.
+            </p>
+          </div>
+          <div class="gallery-counter" id="galleryCounter"></div>
+        </div>
+
+        <div class="filter-bar" id="galleryFilters" role="tablist">
+          <button class="filter-chip active" data-filter="all" data-i18n="filterAll">All Media</button>
+          <button class="filter-chip" data-filter="video" data-i18n="filterVideos">Videos</button>
+          <button class="filter-chip" data-filter="phases" data-i18n="filterPhases">Field Phases</button>
+          <button class="filter-chip" data-filter="training" data-i18n="filterTraining">Training</button>
+          <button class="filter-chip" data-filter="document">PPTX Materials</button>
+          <button class="filter-chip" data-filter="logistics" data-i18n="filterLogistics">Kit Lena-Dena</button>
+          <button class="filter-chip" data-filter="janUpyogi" data-i18n="filterJanUpyogi">Jan Upyogi Karya</button>
+          <button class="filter-chip" data-filter="officers" data-i18n="filterOfficers">Officers</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Official Census & Charge Portals -->
+    <section class="section-ivory portals-section" id="portals">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="secPortalsEyebrow">Official Resources &amp; Help</span>
+          <h2 class="section-title" data-i18n="secPortalsTitle">Census 2027 &amp; Charge Officer Portals</h2>
+          <p class="section-desc" data-i18n="secPortalsDesc">
+            Quick access to the official Government of India Census portal, CMMS Charge Officer monitoring system, and Citizen Self-Enumeration portal.
+          </p>
+        </div>
+        <div class="portals-grid" id="portalsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="brand-crest-pair" aria-hidden="true">
+          <img src="assets/madhubani-district-logo.jpg" alt="Madhubani District Emblem" class="crest-img" />
+          <img src="assets/nagar-nigam-madhubani-logo.jpg" alt="Nagar Nigam Madhubani Logo" class="crest-img" />
+        </div>
+        <div>
+          <strong class="footer-title" data-i18n="footerTitle">Census 2027 • Nagar Nigam Madhubani, Bihar</strong>
+        </div>
+      </div>
+      <div class="footer-actions">
+        <button class="btn-secondary-glass btn-sm" id="footerDriveBtn" type="button">Manage Google Drive Media</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="copyright-badge">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M14.8 9.2a4 4 0 1 0 0 5.6"/>
+        </svg>
+        <span>&copy; 2026&ndash;2027 Nagar Nigam Madhubani &bull; All Rights Reserved</span>
+      </span>
+      <span class="designed-by">Designed by <strong>Avinash Shankar</strong></span>
+    </div>
+  </footer>
+
+  <!-- Lightbox / Cinema Video Theater Modal -->
+  <div class="modal-backdrop" id="mediaModal" hidden>
+    <div class="cinema-modal" role="dialog" aria-modal="true" aria-labelledby="mediaModalTitle">
+      <button class="modal-close" id="closeMediaModal" aria-label="Close">&times;</button>
+      <div class="cinema-modal-stage" id="mediaModalStage"></div>
+      <div class="cinema-modal-meta">
+        <div>
+          <span class="modal-cat-badge" id="mediaModalBadge"></span>
+          <h3 id="mediaModalTitle"></h3>
+          <p id="mediaModalCaption"></p>
+        </div>
+        <div class="cinema-modal-nav">
+          <button class="btn-nav-circle" id="prevMediaBtn" title="Previous">&#8592;</button>
+          <button class="btn-nav-circle" id="nextMediaBtn" title="Next">&#8594;</button>
+          <a class="btn-secondary-glass btn-sm" id="mediaModalDriveLink" target="_blank" rel="noopener noreferrer" data-i18n="openInDrive">Open in Google Drive</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Officer Moments Drawer Modal -->
+  <div class="modal-backdrop" id="officerModal" hidden>
+    <div class="officer-modal" role="dialog" aria-modal="true" aria-labelledby="officerModalName">
+      <button class="modal-close" id="closeOfficerModal" aria-label="Close">&times;</button>
+      <div id="officerModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Google Drive Media Connector Studio Modal -->
+  <div class="modal-backdrop" id="driveStudioModal" hidden>
+    <div class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="driveStudioTitle">
+      <button class="modal-close" id="closeDriveStudio" aria-label="Close">&times;</button>
+      <div class="studio-header">
+        <span class="eyebrow eyebrow-gold">Zero-Storage Cloud Integration</span>
+        <h3 id="driveStudioTitle">Google Drive Media Studio</h3>
+        <p>Connect public Google Drive folders or paste individual Google Drive photo/video share links directly. Export the updated <code>census-data.json</code> anytime to publish your changes.</p>
+      </div>
+
+      <div class="studio-tabs">
+        <button class="studio-tab active" data-tab="folder">1. Connect Drive Folder</button>
+        <button class="studio-tab" data-tab="links">2. Add Individual Drive Links</button>
+        <button class="studio-tab" data-tab="officers">3. Edit Officers & Hero</button>
+      </div>
+
+      <div class="studio-body">
+        <!-- Tab 1: Folder Sync -->
+        <div class="studio-pane active" id="studioPaneFolder">
+          <label class="field-label">Google Drive Folder Link or Folder ID (Set sharing to "Anyone with the link → Viewer")</label>
+          <div class="input-row">
+            <input type="text" id="driveFolderInput" value="https://drive.google.com/drive/folders/1bx1qzooXEidGxCSTRT50IOgmKgloWfig" placeholder="https://drive.google.com/drive/folders/1AbC..." />
+            <select id="driveFolderCategory">
+              <option value="all">Auto-detect Subfolders (All)</option>
+              <option value="phases">Field Phases</option>
+              <option value="training">Training Workshops</option>
+              <option value="logistics">Kit Distribution (Lena-Dena)</option>
+              <option value="janUpyogi">Jan Upyogi Karya</option>
+              <option value="officers">Officers & DM Moments</option>
+              <option value="moments">Cinematic Moments</option>
+            </select>
+            <button class="btn-primary-gold" id="syncDriveFolderBtn" type="button">Fetch from Drive</button>
+          </div>
+          <p class="studio-hint" id="driveFolderFeedback">
+            Note: Automatic folder listing works with any public Google Drive folder ("Anyone with the link → Viewer"). You can also use Tab 2 to paste share links directly!
+          </p>
+        </div>
+
+        <!-- Tab 2: Direct Link Adder -->
+        <div class="studio-pane" id="studioPaneLinks">
+          <div class="form-grid-2">
+            <div>
+              <label class="field-label">Google Drive Photo/Video Share URL or File ID</label>
+              <input type="text" id="linkDriveUrl" placeholder="https://drive.google.com/file/d/FILE_ID/view?usp=sharing" />
+            </div>
+            <div>
+              <label class="field-label">Media Type</label>
+              <select id="linkMediaType">
+                <option value="image">Photo (Image)</option>
+                <option value="video">Video (Documentary / Clip)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label">Assign to Section / Category</label>
+              <select id="linkTargetSection">
+                <option value="moment:phases">Cinematic Gallery — Field Phases</option>
+                <option value="moment:training">Cinematic Gallery — Training</option>
+                <option value="moment:logistics">Cinematic Gallery — Kit Lena-Dena</option>
+                <option value="moment:janUpyogi">Cinematic Gallery — Jan Upyogi Karya</option>
+                <option value="moment:officers">Cinematic Gallery — Officers Moments</option>
+                <option value="phase:phase-1">Phase 01 Media (HLO • Apr–Sep 2026)</option>
+                <option value="phase:phase-2">Phase 02 Media (PE • Training & Feb 2027)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label">Title (English / Hindi)</label>
+              <input type="text" id="linkTitle" placeholder="e.g. Ward 14 Enumerator Training Session" />
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <label class="field-label">Caption / Details</label>
+            <input type="text" id="linkCaption" placeholder="Brief description of this moment..." />
+          </div>
+          <div class="studio-actions-row">
+            <button class="btn-primary-gold" id="addDirectLinkBtn" type="button">Add Drive Media Item</button>
+          </div>
+        </div>
+
+        <!-- Tab 3: Officer & Hero Quick Editor -->
+        <div class="studio-pane" id="studioPaneOfficers">
+          <div class="form-grid-2">
+            <div>
+              <label class="field-label">Hero Documentary Video (Google Drive Link)</label>
+              <input type="text" id="heroVideoUrlInput" placeholder="https://drive.google.com/file/d/.../view" />
+            </div>
+            <div>
+              <label class="field-label">Select Officer to Update</label>
+              <select id="editOfficerSelect"></select>
+            </div>
+            <div>
+              <label class="field-label">Officer Name (English)</label>
+              <input type="text" id="editOfficerNameEn" placeholder="Actual Officer Name" />
+            </div>
+            <div>
+              <label class="field-label">Officer Name (Hindi)</label>
+              <input type="text" id="editOfficerNameHi" placeholder="अधिकारी का नाम" />
+            </div>
+            <div>
+              <label class="field-label">Officer Portrait (Google Drive Photo Link)</label>
+              <input type="text" id="editOfficerPhotoUrl" placeholder="https://drive.google.com/file/d/.../view" />
+            </div>
+            <div>
+              <label class="field-label">Add Officer Moment Link (Photo/Video)</label>
+              <input type="text" id="editOfficerMomentUrl" placeholder="https://drive.google.com/file/d/.../view" />
+            </div>
+          </div>
+          <div class="studio-actions-row">
+            <button class="btn-primary-gold" id="saveOfficerUpdateBtn" type="button">Apply Officer & Hero Changes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-footer">
+        <button class="btn-secondary-glass btn-sm" id="resetLocalDataBtn" type="button">Reset Browser Overrides</button>
+        <button class="btn-primary-gold" id="exportConfigBtn" type="button">Download census-data.json</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

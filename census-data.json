@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "titleEn": "16th Census of India 2027 — Nagar Nigam Madhubani",
+    "titleHi": "भारत की 16वीं जनगणना 2027 — नगर निगम मधुबनी",
+    "subtitleEn": "Phase I (HLO: Apr–Sep 2026) & Phase II (PE: 9–28 Feb 2027) — Operations, Training, Logistics, Jan Upyogi Karya & Leadership",
+    "subtitleHi": "प्रथम चरण (HLO: अप्रैल–सितंबर 2026) एवं द्वितीय चरण (PE: 9–28 फरवरी 2027) — प्रशिक्षण, सामग्री लेना-देना, जन-उपयोगी कार्य एवं नेतृत्व",
+    "district": "Madhubani, Bihar",
+    "ulb": "Nagar Nigam Madhubani",
+    "heroVideoDriveUrl": "https://drive.google.com/file/d/1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6/view",
+    "heroPosterDriveUrl": "https://drive.google.com/file/d/1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6/view",
+    "driveFolders": {
+      "root": "1D0hbq3zAclvzqLLrcz7ZCRovvBoc8VeL",
+      "secondary": "1bx1qzooXEidGxCSTRT50IOgmKgloWfig",
+      "tertiary": "1OxNOEOVYwJxfiHujTWTOMv6AnoVb9KIy",
+      "phases": "1bx1qzooXEidGxCSTRT50IOgmKgloWfig",
+      "training": "1D0hbq3zAclvzqLLrcz7ZCRovvBoc8VeL",
+      "photos": "1p3J1EcQxrc8sfFehX7BOMvUMFwJoDHpk",
+      "logistics": "",
+      "janUpyogi": "",
+      "officers": "",
+      "moments": ""
+    }
+  },
+  "stats": [
+    { "id": "wards", "value": "45", "labelEn": "Municipal Wards Covered", "labelHi": "नगर निगम वार्ड" },
+    { "id": "personnel", "value": "850+", "labelEn": "Enumerators & Supervisors", "labelHi": "प्रगणक एवं पर्यवेक्षक" },
+    { "id": "trainings", "value": "36", "labelEn": "Training Workshops Held", "labelHi": "प्रशिक्षण कार्यशालाएँ" },
+    { "id": "kits", "value": "1,200+", "labelEn": "Census Kits & Devices Issued", "labelHi": "किट एवं सामग्री वितरण" },
+    { "id": "welfare", "value": "24+", "labelEn": "Jan Upyogi District Works", "labelHi": "जन-उपयोगी कार्य" }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "number": "01",
+      "status": "completed",
+      "dateEn": "Phase I (HLO) • 1 April – September 2026 (Completed)",
+      "dateHi": "प्रथम चरण (HLO) • 1 अप्रैल – सितंबर 2026 (पूर्ण)",
+      "titleEn": "House Listing & Housing Census (HLO)",
+      "titleHi": "मकान सूचीकरण एवं मकानों की गणना (HLO)",
+      "summaryEn": "Completed across Nagar Nigam Madhubani from 1 April 2026 through September 2026 — covering Census Cell setup, ward-wise Houselisting Block (HLB) mapping, material & register distribution (लेना-देना), and complete listing of all buildings, houses, structural conditions, and household amenities.",
+      "summaryHi": "1 अप्रैल 2026 से सितंबर 2026 तक नगर निगम मधुबनी में सफलतापूर्वक पूर्ण — जनगणना कोषांग गठन, सभी 45 वार्डों का HLB मानचित्रण, सामग्री व रजिस्टर वितरण (लेना-देना), तथा प्रत्येक घर और मकान की सूची, स्थिति व आवासीय सुविधाओं का संपूर्ण संकलन।",
+      "highlightsEn": [
+        "1 April – September 2026 statutory HLO execution across all 45 municipal wards",
+        "Complete listing of residential & non-residential houses, structure & civic amenities",
+        "Census Charge Office setup, ward-wise HLB maps & enumerator kit lena-dena",
+        "Field launch & regular review meetings chaired by District Magistrate & Municipal Commissioner"
+      ],
+      "highlightsHi": [
+        "1 अप्रैल से सितंबर 2026 तक सभी 45 वार्डों में प्रथम चरण (HLO) का सफल संचालन",
+        "घरों और मकानों की सूची, निर्माण स्थिति एवं बुनियादी सुविधाओं का सटीक अंकन",
+        "जनगणना चार्ज केंद्र गठन, HLB मानचित्रण एवं सामग्री वितरण-संकलन (लेना-देना)",
+        "जिला पदाधिकारी एवं नगर आयुक्त द्वारा नियमित समीक्षा व क्षेत्रीय निरीक्षण"
+      ],
+      "driveMedia": [
+        {
+          "id": "1qTTlVP2NxtlxQEG6MktgdB6mTlkBB1E0",
+          "driveUrl": "https://drive.google.com/file/d/1qTTlVP2NxtlxQEG6MktgdB6mTlkBB1E0/view",
+          "type": "video",
+          "titleEn": "Phase I (HLO) Kickoff & Operations — Clip 01",
+          "titleHi": "प्रथम चरण (HLO) प्रारंभिक कार्य — वीडियो 01",
+          "date": "25 Mar 2026"
+        },
+        {
+          "id": "1lxY-Tswrc7oZjSjGHZuhmOh1Kdr36Qi_",
+          "driveUrl": "https://drive.google.com/file/d/1lxY-Tswrc7oZjSjGHZuhmOh1Kdr36Qi_/view",
+          "type": "video",
+          "titleEn": "Phase I (HLO) Kickoff & Operations — Clip 02",
+          "titleHi": "प्रथम चरण (HLO) प्रारंभिक कार्य — वीडियो 02",
+          "date": "25 Mar 2026"
+        },
+        {
+          "id": "1ohQZYo9ePVhPLBnZ-mz-aFjxk1sI7byW",
+          "driveUrl": "https://drive.google.com/file/d/1ohQZYo9ePVhPLBnZ-mz-aFjxk1sI7byW/view",
+          "type": "video",
+          "titleEn": "Phase I (HLO) Kickoff & Operations — Clip 03",
+          "titleHi": "प्रथम चरण (HLO) प्रारंभिक कार्य — वीडियो 03",
+          "date": "25 Mar 2026"
+        },
+        {
+          "id": "1ZEYyI34EhXNg1Ie3xOPXQ_Y4JI0PyZxk",
+          "driveUrl": "https://drive.google.com/file/d/1ZEYyI34EhXNg1Ie3xOPXQ_Y4JI0PyZxk/view",
+          "type": "video",
+          "titleEn": "Phase I (HLO) Kickoff & Operations — Clip 04",
+          "titleHi": "प्रथम चरण (HLO) प्रारंभिक कार्य — वीडियो 04",
+          "date": "25 Mar 2026"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "number": "02",
+      "status": "active",
+      "dateEn": "Phase II (PE) • Training Done • Field Proposed: 9 – 28 Feb 2027",
+      "dateHi": "द्वितीय चरण (PE) • प्रशिक्षण पूर्ण • मुख्य गणना प्रस्तावित: 9 – 28 फरवरी 2027",
+      "titleEn": "Population Enumeration (PE) — Training, Logistics & Field Survey",
+      "titleHi": "जनसंख्या गणना (PE) — प्रशिक्षण, सामग्री लेना-देना एवं क्षेत्रीय गणना",
+      "summaryEn": "Multi-batch Phase-II trainings (Batch 1–5, Nov–Dec 2026) and 18 official PPTX modules completed ahead of the proposed 9–28 February 2027 Population Enumeration window (separate schedule for snow-bound Himalayan regions) — capturing every individual & household's name, age, gender, education, employment, migration, marital status, caste, and final validation.",
+      "summaryHi": "9 से 28 फरवरी 2027 (प्रस्तावित; हिमालयी/बर्फ़बारी क्षेत्रों हेतु पृथक समय-सीमा) को होने वाली जनसंख्या गणना (PE) के लिए नवम्बर–दिसम्बर 2026 में बैच 1–5 का सघन प्रशिक्षण पूर्ण — प्रत्येक व्यक्ति व परिवार का नाम, आयु, लिंग, शिक्षा, रोजगार, प्रवास, वैवाहिक स्थिति, जाति विवरण एवं किट लेना-देना व्यवस्था।",
+      "highlightsEn": [
+        "Batch 1–5 Master Trainer, Supervisor & Enumerator Trainings completed (30 Nov – 09 Dec 2026)",
+        "Proposed PE Field Enumeration: 9–28 Feb 2027 (including Revisional Round & Houseless Census)",
+        "Capturing Name, Age, Gender, Education, Employment, Migration, Marital Status & Caste via PE App",
+        "Kit distribution, ID cards, EB Layout Maps & daily Charge Center return logs (लेना-देना)"
+      ],
+      "highlightsHi": [
+        "बैच 1 से 5 तक प्रशिक्षण व 18 आधिकारिक PPTX मॉड्यूल पूर्ण (30 नवम्बर – 09 दिसम्बर 2026)",
+        "प्रस्तावित मुख्य गणना अवधि: 9–28 फरवरी 2027 (पुनरीक्षण चक्र एवं बेघर जनगणना सहित)",
+        "हर व्यक्ति का नाम, आयु, लिंग, शिक्षा, रोजगार, प्रवास, वैवाहिक स्थिति व जाति का डिजिटल संकलन",
+        "प्रगणक किट, पहचान पत्र, EB नक्शे एवं चार्ज केंद्र पर सामग्री लेना-देना व अंतिम सत्यापन"
+      ],
+      "driveMedia": [
+        {
+          "id": "1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi",
+          "driveUrl": "https://drive.google.com/file/d/1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi/view",
+          "photoUrl": "assets/training-batch-group.jpg",
+          "type": "image",
+          "batch": "Training Batches",
+          "titleEn": "Training Batch Group Photo — Nagar Nigam Madhubani",
+          "titleHi": "प्रशिक्षण बैच समूह फोटो — नगर निगम मधुबनी",
+          "date": "Nov – Dec 2026"
+        },
+        {
+          "id": "1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6",
+          "driveUrl": "https://drive.google.com/file/d/1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6/view",
+          "type": "video",
+          "batch": "Batch 1 & 2",
+          "titleEn": "Batch 1 & 2 Training Session (Clip 1)",
+          "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र (वीडियो 1)",
+          "date": "30 Nov – 02 Dec 2026"
+        },
+        {
+          "id": "1_-M9igmfCq0dElfG_QBhd7wKvGQkSi8E",
+          "driveUrl": "https://drive.google.com/file/d/1_-M9igmfCq0dElfG_QBhd7wKvGQkSi8E/view",
+          "type": "video",
+          "batch": "Batch 3 & 4",
+          "titleEn": "Batch 3 & 4 Training Session (Clip 1)",
+          "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र (वीडियो 1)",
+          "date": "02 Dec – 05 Dec 2026"
+        },
+        {
+          "id": "1uOEKJw-G2ie90sgKlcq5qkBdC3Y-KqLV",
+          "driveUrl": "https://drive.google.com/file/d/1uOEKJw-G2ie90sgKlcq5qkBdC3Y-KqLV/view",
+          "type": "video",
+          "batch": "Batch 4 & 5",
+          "titleEn": "Batch 4 & 5 Training Session (Clip 1)",
+          "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र (वीडियो 1)",
+          "date": "07 Dec – 09 Dec 2026"
+        },
+        {
+          "id": "1r798_TW4UDFud3D4SQVY-n0uz1d7oQO2",
+          "driveUrl": "https://drive.google.com/file/d/1r798_TW4UDFud3D4SQVY-n0uz1d7oQO2/view",
+          "type": "document",
+          "batch": "Training Materials Ph-2",
+          "titleEn": "Day 1: Intro to Census 2027 Phase II (Hindi PPTX)",
+          "titleHi": "दिवस 1: जनगणना 2027 चरण-II परिचय (हिन्दी PPTX)",
+          "date": "Day 1 Deck"
+        }
+      ]
+    }
+  ],
+  "janUpyogiWorks": [
+    {
+      "id": "work-swachhata",
+      "categoryEn": "Sanitation & Environment",
+      "categoryHi": "स्वच्छता एवं पर्यावरण",
+      "titleEn": "Door-to-Door Waste Collection & Urban Cleanliness Drive",
+      "titleHi": "घर-घर कचरा संग्रहण एवं स्वच्छ मधुबनी अभियान",
+      "statusEn": "Operational Across 45 Wards",
+      "statusHi": "सभी 45 वार्डों में सक्रिय",
+      "impactMetric": "100% Ward Coverage",
+      "descriptionEn": "Modernized solid waste tippers, segregated waste collection, regular drain desilting, and beautification of major chowks and Mithila heritage corridors across Nagar Nigam Madhubani.",
+      "descriptionHi": "नगर निगम मधुबनी के सभी 45 वार्डों में आधुनिक टिपर वाहनों द्वारा कचरा संग्रहण, नालों की नियमित उड़ाही, तथा प्रमुख चौक-चौराहों का सौंदर्यीकरण एवं स्वच्छता अभियान।",
+      "driveMedia": []
+    },
+    {
+      "id": "work-water-roads",
+      "categoryEn": "Urban Infrastructure",
+      "categoryHi": "शहरी आधारभूत संरचना",
+      "titleEn": "PCC Roads, Storm Water Drainage & Har Ghar Nal-Jal",
+      "titleHi": "पीसीसी सड़क, जल-निकासी नाला एवं हर घर नल-जल",
+      "statusEn": "Completed & Ongoing",
+      "statusHi": "पूर्ण एवं प्रगतिशील",
+      "impactMetric": "42+ Km Upgraded",
+      "descriptionEn": "Construction of durable PCC roads, covered storm-water drains to prevent monsoon waterlogging, and expansion of clean piped drinking water networks in newly merged municipal wards.",
+      "descriptionHi": "जल-जमाव से मुक्ति हेतु पक्के नालों व पीसीसी सड़कों का निर्माण तथा नगर निगम के विस्तारित वार्डों में शुद्ध पेयजल पाइपलाइन का विस्तार।",
+      "driveMedia": []
+    },
+    {
+      "id": "work-lighting",
+      "categoryEn": "Public Safety & Energy",
+      "categoryHi": "जन सुरक्षा एवं प्रकाश व्यवस्था",
+      "titleEn": "High-Mast & LED Smart Street Lighting Network",
+      "titleHi": "हाई-मास्ट लाइट एवं एलईडी स्ट्रीट लाइट नेटवर्क",
+      "statusEn": "Installed at Key Junctions",
+      "statusHi": "प्रमुख स्थलों पर स्थापित",
+      "impactMetric": "3,400+ LED Units",
+      "descriptionEn": "Energy-efficient LED street lights and solar high-mast towers installed across markets, railway station approach roads, ghats, and residential lanes for safer night mobility.",
+      "descriptionHi": "बाजार क्षेत्रों, स्टेशन रोड, तालाब घाटों और आवासीय गलियों में ऊर्जा-सक्षम एलईडी स्ट्रीट लाइट व सोलर हाई-मास्ट लाइट की स्थापना।",
+      "driveMedia": []
+    },
+    {
+      "id": "work-jal-jeevan",
+      "categoryEn": "Water & Heritage Conservation",
+      "categoryHi": "जल-जीवन-हरियाली मिशन",
+      "titleEn": "Pokhar (Pond) Rejuvenation & Mithila Art Beautification",
+      "titleHi": "ऐतिहासिक तालाबों का जीर्णोद्धार एवं मिथिला पेंटिंग सौंदर्यीकरण",
+      "statusEn": "District Flagship Work",
+      "statusHi": "जिला प्रमुख पहल",
+      "impactMetric": "18+ Ponds Restored",
+      "descriptionEn": "Restoration of traditional ponds (पोखर) with stair ghats, plantation drives, and iconic Mithila-Madhubani wall art showcasing local cultural pride across public buildings.",
+      "descriptionHi": "मधुबनी के ऐतिहासिक तालाबों का सौंदर्यीकरण, सीढ़ी घाट निर्माण, वृक्षारोपण एवं सार्वजनिक भवनों पर विश्वप्रसिद्ध मिथिला पेंटिंग का अंकन।",
+      "driveMedia": []
+    },
+    {
+      "id": "work-digital-governance",
+      "categoryEn": "Digital Governance",
+      "categoryHi": "डिजिटल सुशासन एवं जन-संवाद",
+      "titleEn": "Jan Shikayat Redressal, Public Service Counters & GIS Mapping",
+      "titleHi": "जन शिकायत निवारण, लोक सेवा केंद्र एवं डिजिटल मैपिंग",
+      "statusEn": "Live & Citizen-First",
+      "statusHi": "सक्रिय एवं पारदर्शी",
+      "impactMetric": "94% Timely Disposal",
+      "descriptionEn": "Fast-track grievance redressal camps, RTPS/citizen service facilitation, property tax digitization, and seamless administrative synergy supporting Census 2027.",
+      "descriptionHi": "त्वरित जन शिकायत निवारण शिविर, लोक सेवा अधिकार केंद्रों का सुदृढ़ीकरण, डिजिटल संपत्ति कर एवं जनगणना 2027 हेतु सटीक जीआईएस डेटाबेस।",
+      "driveMedia": []
+    },
+    {
+      "id": "work-social-welfare",
+      "categoryEn": "Health, Education & Welfare",
+      "categoryHi": "स्वास्थ्य, शिक्षा एवं जन कल्याण",
+      "titleEn": "Public Health Camps, Smart Classrooms & Anganwadi Support",
+      "titleHi": "स्वास्थ्य शिविर, स्मार्ट क्लासरूम एवं आंगनबाड़ी सुदृढ़ीकरण",
+      "statusEn": "Continuous District Drive",
+      "statusHi": "निरंतर जिला अभियान",
+      "impactMetric": "120+ Camps Conducted",
+      "descriptionEn": "Regular district-wide health checkup camps, urban primary health center upgrades, school smart-class facilities, and targeted welfare saturation for senior citizens & marginalized families.",
+      "descriptionHi": "शहरी एवं ग्रामीण क्षेत्रों में नियमित स्वास्थ्य जांच शिविर, सरकारी विद्यालयों में स्मार्ट क्लास उन्नयन एवं पात्र लाभुकों तक कल्याणकारी योजनाओं की पहुँच।",
+      "driveMedia": []
+    }
+  ],
+  "officers": [
+    {
+      "id": "officer-dm",
+      "tier": "apex",
+      "roleEn": "District Magistrate & Principal Census Officer",
+      "roleHi": "जिला पदाधिकारी एवं प्रधान जनगणना अधिकारी, मधुबनी",
+      "nameEn": "Mr. Anand Sharma",
+      "nameHi": "श्री आनंद शर्मा",
+      "departmentEn": "District Collectorate, Madhubani",
+      "departmentHi": "समाहरणालय, मधुबनी",
+      "quoteEn": "Census 2027 is the bedrock of evidence-based development for Madhubani. Every single household counted accurately shapes schools, healthcare, and civic infrastructure for the next decade.",
+      "quoteHi": "जनगणना 2027 मधुबनी के समग्र विकास की आधारशिला है। प्रत्येक परिवार की सटीक गणना आने वाले दशक में शिक्षा, स्वास्थ्य और नागरिक सुविधाओं के निर्माण का मार्ग प्रशस्त करती है।",
+      "responsibilitiesEn": [
+        "Overall district command & statutory oversight of Census 2027",
+        "Chairing District Census Coordination Committee meetings",
+        "Leading Jan Upyogi public-welfare monitoring & field inspections"
+      ],
+      "responsibilitiesHi": [
+        "संपूर्ण जिले में जनगणना 2027 का सर्वोच्च पर्यवेक्षण एवं मार्गदर्शन",
+        "जिला स्तरीय जनगणना समन्वय समिति की अध्यक्षता",
+        "जन-उपयोगी विकास कार्यों एवं फील्ड अभियानों का प्रत्यक्ष निरीक्षण"
+      ],
+      "photoUrl": "assets/dm-madhubani.jpg",
+      "photoDriveUrl": "",
+      "momentsDriveUrls": []
+    },
+    {
+      "id": "officer-commissioner",
+      "tier": "apex",
+      "roleEn": "Municipal Commissioner & Principal Urban Census Officer",
+      "roleHi": "नगर आयुक्त, नगर निगम मधुबनी",
+      "nameEn": "Mr. Umesh Bharti",
+      "nameHi": "श्री उमेश भारती",
+      "departmentEn": "Nagar Nigam Madhubani",
+      "departmentHi": "नगर निगम मुख्यालय, मधुबनी",
+      "quoteEn": "With seamless teamwork across all 45 wards, Nagar Nigam Madhubani is delivering both meticulous Census operations and visible Jan Upyogi civic transformation.",
+      "quoteHi": "सभी 45 वार्डों में सुसंगठित टीमवर्क के माध्यम से नगर निगम मधुबनी जनगणना 2027 के सटीक संपादन के साथ-साथ जन-उपयोगी शहरी बदलाव को धरातल पर उतार रहा है।",
+      "responsibilitiesEn": [
+        "Executing urban Census operations across all 45 Nagar Nigam wards",
+        "Supervising training batches, logistics (kit lena-dena) & digital sync",
+        "Spearheading urban sanitation, roads, lighting & pond beautification"
+      ],
+      "responsibilitiesHi": [
+        "नगर निगम के सभी 45 वार्डों में शहरी जनगणना का प्रत्यक्ष संचालन",
+        "प्रशिक्षण सत्र, किट वितरण (लेना-देना) एवं डिजिटल प्रगति की निगरानी",
+        "शहरी स्वच्छता, सड़क, स्ट्रीट लाइट व तालाब सौंदर्यीकरण परियोजनाओं का नेतृत्व"
+      ],
+      "photoUrl": "assets/nagar-aayukt-madhubani.jpg",
+      "photoDriveUrl": "",
+      "momentsDriveUrls": [
+        {
+          "id": "14UTpTuDzgL8_G4xa7bEdlZjXzdKSttRb",
+          "driveUrl": "https://drive.google.com/file/d/14UTpTuDzgL8_G4xa7bEdlZjXzdKSttRb/view",
+          "photoUrl": "assets/nagar-aayukt-congrats-pag.jpg",
+          "type": "image",
+          "titleEn": "Congratulations & Felicitation to Mr. Umesh Bharti on Successful Training",
+          "titleHi": "सफल प्रशिक्षण आयोजन हेतु नगर आयुक्त श्री उमेश भारती जी का पाग-अंगवस्त्र से अभिनंदन एवं बधाई",
+          "captionEn": "Nagar Nigam team congratulating Municipal Commissioner Mr. Umesh Bharti with Mithila Pag, Angavastram & celebration.",
+          "captionHi": "सफल प्रशिक्षण बैच संपन्न होने पर नगर निगम परिवार द्वारा नगर आयुक्त महोदय श्री उमेश भारती जी का मिथिला पाग एवं अंगवस्त्र से सम्मान व बधाई।",
+          "date": "Dec 2026"
+        },
+        {
+          "id": "11k5Sx82RWg9HVqLqIruxJNUjEXFW0JcH",
+          "driveUrl": "https://drive.google.com/file/d/11k5Sx82RWg9HVqLqIruxJNUjEXFW0JcH/view",
+          "photoUrl": "assets/nagar-aayukt-congrats-bouquet.jpg",
+          "type": "image",
+          "titleEn": "Bouquet Congratulations to Municipal Commissioner Mr. Umesh Bharti",
+          "titleHi": "नगर आयुक्त महोदय श्री उमेश भारती जी को सफल प्रशिक्षण पर पुष्पगुच्छ बधाई",
+          "captionEn": "Officers extending warm congratulations to Municipal Commissioner Mr. Umesh Bharti at Nagar Nigam office.",
+          "captionHi": "नगर निगम मधुबनी कार्यालय में नगर आयुक्त महोदय श्री उमेश भारती जी को सफल प्रशिक्षण आयोजन की बधाई देते हुए अधिकारीगण।",
+          "date": "Dec 2026"
+        },
+        {
+          "id": "1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi",
+          "driveUrl": "https://drive.google.com/file/d/1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi/view",
+          "photoUrl": "assets/training-batch-group.jpg",
+          "type": "image",
+          "titleEn": "With Phase-II Training Batch, Supervisors & Enumerators",
+          "titleHi": "द्वितीय चरण प्रशिक्षण बैच, पर्यवेक्षक एवं प्रगणकों के साथ समूह चित्र",
+          "date": "Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "officer-adm-nodal",
+      "tier": "senior",
+      "roleEn": "ADM & District Nodal Census Officer",
+      "roleHi": "अपर समाहर्ता (ADM) एवं जिला नोडल पदाधिकारी (जनगणना)",
+      "nameEn": "Mr. Mukesh Ranjan",
+      "nameHi": "श्री मुकेश रंजन",
+      "departmentEn": "District Census Cell, Madhubani",
+      "departmentHi": "जिला जनगणना कोषांग, मधुबनी",
+      "quoteEn": "Precision in training and real-time supervision ensures zero error from the first house listing block to the final digital upload.",
+      "quoteHi": "सटीक प्रशिक्षण और सतत पर्यवेक्षण से प्रारंभिक ब्लॉक मानचित्रण से लेकर अंतिम डिजिटल संकलन तक शून्य-त्रुटि सुनिश्चित होती है।",
+      "responsibilitiesEn": [
+        "Coordinating state directives from Directorate of Census Operations",
+        "Monitoring Charge Officer readiness & district training calendar"
+      ],
+      "responsibilitiesHi": [
+        "जनगणना निदेशालय के निर्देशों का जिला स्तरीय क्रियान्वयन",
+        "चार्ज अधिकारियों एवं प्रशिक्षण कैलेंडर का समन्वय व समीक्षा"
+      ],
+      "photoUrl": "assets/adm-madhubani.jpg",
+      "photoDriveUrl": "",
+      "momentsDriveUrls": []
+    },
+    {
+      "id": "officer-charge",
+      "tier": "senior",
+      "roleEn": "Deputy Municipal Commissioner / Charge Officer",
+      "roleHi": "उप नगर आयुक्त एवं चार्ज अधिकारी, नगर निगम मधुबनी",
+      "nameEn": "Charge Officer, Nagar Nigam Madhubani",
+      "nameHi": "चार्ज अधिकारी, नगर निगम मधुबनी",
+      "departmentEn": "Census Charge Center, Nagar Nigam",
+      "departmentHi": "जनगणना चार्ज केंद्र, नगर निगम",
+      "quoteEn": "Every kit issued, every register audited, and every ward reviewed brings us closer to a benchmark Census for Madhubani.",
+      "quoteHi": "प्रत्येक किट का व्यवस्थित वितरण, दैनिक जाँच और वार्ड-वार समीक्षा मधुबनी के लिए एक आदर्श जनगणना की नींव रखती है।",
+      "responsibilitiesEn": [
+        "Managing Charge Center operations, kit lena-dena & ward roster",
+        "Resolving field boundary and supervisor queries in real time"
+      ],
+      "responsibilitiesHi": [
+        "चार्ज केंद्र प्रबंधन, सामग्री लेना-देना एवं वार्ड-वार ड्यूटी आवंटन",
+        "फील्ड सीमांकन व पर्यवेक्षी शंकाओं का त्वरित समाधान"
+      ],
+      "photoDriveUrl": "",
+      "momentsDriveUrls": []
+    },
+    {
+      "id": "officer-master-trainers",
+      "tier": "field",
+      "roleEn": "District Master Trainers & Technical Coordinators",
+      "roleHi": "जिला मास्टर ट्रेनर्स एवं तकनीकी समन्वयक दल",
+      "nameEn": "Master Trainers & IT Cell Team",
+      "nameHi": "मास्टर ट्रेनर्स एवं आईटी कोषांग टीम",
+      "departmentEn": "Training & Digital CAPI Wing",
+      "departmentHi": "प्रशिक्षण एवं डिजिटल तकनीकी प्रभाग",
+      "quoteEn": "Empowering 850+ enumerators with hands-on digital confidence transforms complex census guidelines into effortless fieldwork.",
+      "quoteHi": "850 से अधिक प्रगणकों को व्यावहारिक डिजिटल प्रशिक्षण प्रदान कर जटिल जनगणना प्रक्रिया को सरल एवं सटीक बनाया गया है।",
+      "responsibilitiesEn": [
+        "Conducting practical workshops on Census Mobile App & HLBs",
+        "Providing live technical support during field enumeration"
+      ],
+      "responsibilitiesHi": [
+        "जनगणना मोबाइल ऐप एवं HLB पर व्यावहारिक प्रशिक्षण कार्यशालाएँ",
+        "फील्ड सर्वेक्षण के दौरान त्वरित तकनीकी सहायता"
+      ],
+      "photoDriveUrl": "",
+      "momentsDriveUrls": [
+        {
+          "id": "1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi",
+          "driveUrl": "https://drive.google.com/file/d/1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi/view",
+          "photoUrl": "assets/training-batch-group.jpg",
+          "type": "image",
+          "titleEn": "Phase-II Training Batch & Master Trainers Group Photo",
+          "titleHi": "चरण-II प्रशिक्षण बैच एवं मास्टर ट्रेनर्स समूह चित्र",
+          "date": "Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "officer-supervisors",
+      "tier": "field",
+      "roleEn": "Ward Supervisors & Enumerator Brigade",
+      "roleHi": "वार्ड पर्यवेक्षक एवं प्रगणक दल (45 वार्ड)",
+      "nameEn": "Field Supervisors & Enumerators",
+      "nameHi": "क्षेत्रीय पर्यवेक्षक एवं प्रगणक समूह",
+      "departmentEn": "Ward-Level Field Force",
+      "departmentHi": "नगर निगम क्षेत्रीय कार्यबल",
+      "quoteEn": "Walking every lane of Madhubani with dedication—our enumerators are the true backbone of Census 2027.",
+      "quoteHi": "मधुबनी की प्रत्येक गली और मोहल्ले तक निष्ठापूर्वक पहुँचने वाले हमारे प्रगणक एवं पर्यवेक्षक जनगणना 2027 की वास्तविक शक्ति हैं।",
+      "responsibilitiesEn": [
+        "Door-to-door Houselisting & Population Enumeration across 45 wards",
+        "Daily supervisor cross-checks & community coordination"
+      ],
+      "responsibilitiesHi": [
+        "सभी 45 वार्डों में घर-घर जाकर मकान सूचीकरण एवं जनगणना कार्य",
+        "दैनिक पर्यवेक्षी सत्यापन एवं नागरिकों से सहज संवाद"
+      ],
+      "photoDriveUrl": "",
+      "momentsDriveUrls": [
+        {
+          "id": "1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi",
+          "driveUrl": "https://drive.google.com/file/d/1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi/view",
+          "photoUrl": "assets/training-batch-group.jpg",
+          "type": "image",
+          "titleEn": "Ward Supervisors & Enumerator Brigade — Training Batch",
+          "titleHi": "वार्ड पर्यवेक्षक एवं प्रगणक दल — प्रशिक्षण बैच समूह चित्र",
+          "date": "Dec 2026"
+        }
+      ]
+    }
+  ],
+  "trainingCurriculum": [
+    {
+      "day": "Day 1",
+      "titleEn": "Day 1 — Foundations, Mobile App & Basic Particulars",
+      "titleHi": "दिवस 1 — जनगणना परिचय, मोबाइल ऐप एवं मूलभूत विवरण",
+      "decks": [
+        { "id": "1r798_TW4UDFud3D4SQVY-n0uz1d7oQO2", "driveUrl": "https://drive.google.com/file/d/1r798_TW4UDFud3D4SQVY-n0uz1d7oQO2/view", "type": "document", "titleEn": "D1S2: Introduction to Census 2027 Phase II (Hindi)", "titleHi": "D1S2: जनगणना 2027 चरण-II परिचय (हिन्दी)" },
+        { "id": "1_xqemgZtlxEH_MtQMs10DCpMMDgkR0ww", "driveUrl": "https://drive.google.com/file/d/1_xqemgZtlxEH_MtQMs10DCpMMDgkR0ww/view", "type": "document", "titleEn": "D1S3: Census Concepts & Definitions (Hindi)", "titleHi": "D1S3: जनगणना अवधारणाएँ एवं परिभाषाएँ (हिन्दी)" },
+        { "id": "16-5wiWKI26h3Fw3U2JBfRWdo3JDYaU4n", "driveUrl": "https://drive.google.com/file/d/16-5wiWKI26h3Fw3U2JBfRWdo3JDYaU4n/view", "type": "document", "titleEn": "D1S4: PE Mobile App Introduction (Hindi)", "titleHi": "D1S4: PE मोबाइल ऐप परिचय (हिन्दी)" },
+        { "id": "1-VGzFTkU_7woih3xp2rFD-zIX6921ZgD", "driveUrl": "https://drive.google.com/file/d/1-VGzFTkU_7woih3xp2rFD-zIX6921ZgD/view", "type": "document", "titleEn": "D1S5: Q.01–Q.06 Basic Demographic Particulars (Hindi)", "titleHi": "D1S5: प्रश्न 01–06 मूल जनसांख्यिकीय विवरण (हिन्दी)" },
+        { "id": "1H5dosz1ts29f3BdgBtTwspR1FkL1vw5g", "driveUrl": "https://drive.google.com/file/d/1H5dosz1ts29f3BdgBtTwspR1FkL1vw5g/view", "type": "document", "titleEn": "D1S6: Q.07–Q.10 Spouse, Religion, Nationality, Caste", "titleHi": "D1S6: प्रश्न 07–10 जीवनसाथी, धर्म, राष्ट्रीयता, जाति" },
+        { "id": "1Tm_Mn9R7fo5PIPaH67vYLwOrCWH4D6s7", "driveUrl": "https://drive.google.com/file/d/1Tm_Mn9R7fo5PIPaH67vYLwOrCWH4D6s7/view", "type": "document", "titleEn": "D1S7: Q.11–Q.12 Parents Particulars (Hindi)", "titleHi": "D1S7: प्रश्न 11–12 माता-पिता का विवरण (हिन्दी)" },
+        { "id": "1XQKWONODNmXO6kLA61gnGocGjLG8plu1", "driveUrl": "https://drive.google.com/file/d/1XQKWONODNmXO6kLA61gnGocGjLG8plu1/view", "type": "document", "titleEn": "D1S8: Q.13 Disability Particulars (Hindi)", "titleHi": "D1S8: प्रश्न 13 दिव्यांगता विवरण (हिन्दी)" }
+      ]
+    },
+    {
+      "day": "Day 2",
+      "titleEn": "Day 2 — Mother Tongue, Economic Activity, Migration & Fertility",
+      "titleHi": "दिवस 2 — मातृभाषा, आर्थिक कार्यकलाप, प्रवासन एवं प्रजनन क्षमता",
+      "decks": [
+        { "id": "1-a1bJQnYnsruVitOjKKBZWNpSmC_7AvW", "driveUrl": "https://drive.google.com/file/d/1-a1bJQnYnsruVitOjKKBZWNpSmC_7AvW/view", "type": "document", "titleEn": "D2S1: Q.14–Q.17 Mother Tongue (Hindi)", "titleHi": "D2S1: प्रश्न 14–17 मातृभाषा (हिन्दी)" },
+        { "id": "1PqeQEPmH-SjkPUnPLuGMLFlGq2m6Nk42", "driveUrl": "https://drive.google.com/file/d/1PqeQEPmH-SjkPUnPLuGMLFlGq2m6Nk42/view", "type": "document", "titleEn": "D2S2B: Q.18–25 Economic Activity Case Studies (Hindi)", "titleHi": "D2S2B: आर्थिक कार्यकलाप केस स्टडी (हिन्दी)" },
+        { "id": "121mq6UuX9zALfEEd-5P9pV0CGYyOv2OR", "driveUrl": "https://drive.google.com/file/d/121mq6UuX9zALfEEd-5P9pV0CGYyOv2OR/view", "type": "document", "titleEn": "D2S2: Q.18–25 Economic Activity (Bilingual)", "titleHi": "D2S2: प्रश्न 18–25 आर्थिक कार्यकलाप (द्विभाषी)" },
+        { "id": "13K16irJn4af4zzN-gbNv8se78iX5rGVS", "driveUrl": "https://drive.google.com/file/d/13K16irJn4af4zzN-gbNv8se78iX5rGVS/view", "type": "document", "titleEn": "D2S3: Q.26–30 Migration (Bilingual)", "titleHi": "D2S3: प्रश्न 26–30 प्रवासन (द्विभाषी)" },
+        { "id": "1s66zQN2RkqUhcjHjzclj4zwXFNk2_5UG", "driveUrl": "https://drive.google.com/file/d/1s66zQN2RkqUhcjHjzclj4zwXFNk2_5UG/view", "type": "document", "titleEn": "D2S4: Q.31–33 Fertility (Bilingual)", "titleHi": "D2S4: प्रश्न 31–33 प्रजनन क्षमता (द्विभाषी)" },
+        { "id": "1xplPOA1qaEaK6GTjt89PUEpgvkKkUhtf", "driveUrl": "https://drive.google.com/file/d/1xplPOA1qaEaK6GTjt89PUEpgvkKkUhtf/view", "type": "document", "titleEn": "D2S5: Q.34–40 Revisional Round & Houseless Enumeration", "titleHi": "D2S5: प्रश्न 34–40 पुनरीक्षण चक्र एवं बेघर जनगणना" }
+      ]
+    },
+    {
+      "day": "Day 3",
+      "titleEn": "Day 3 — Data Security, EB Layout Maps & Field Approach",
+      "titleHi": "दिवस 3 — डेटा सुरक्षा, EB मानचित्रण एवं गृह-संपर्क विधि",
+      "decks": [
+        { "id": "1q0PAThvzJy6vOeCwiavr19U6EAbqsObk", "driveUrl": "https://drive.google.com/file/d/1q0PAThvzJy6vOeCwiavr19U6EAbqsObk/view", "type": "document", "titleEn": "Data Ethics & Security of Mobile and Web Apps", "titleHi": "मोबाइल और वेब ऐप की डेटा नैतिकता एवं सुरक्षा" },
+        { "id": "1lvzwg3AZCKc9j9VKtu21U_67qZFlPt03", "driveUrl": "https://drive.google.com/file/d/1lvzwg3AZCKc9j9VKtu21U_67qZFlPt03/view", "type": "document", "titleEn": "D3S1: Self-Enumeration in PE & Role of ES (Hindi)", "titleHi": "D3S1: स्व-गणना (SE) एवं पर्यवेक्षक की भूमिका (हिन्दी)" },
+        { "id": "1_xA5IXpuNczbP_v8wv-Tku7OQQ9TObl2", "driveUrl": "https://drive.google.com/file/d/1_xA5IXpuNczbP_v8wv-Tku7OQQ9TObl2/view", "type": "document", "titleEn": "D3S2: Preparation of EB Layout Maps (Hindi)", "titleHi": "D3S2: EB लेआउट मानचित्र निर्माण (हिन्दी)" },
+        { "id": "1rQ0NoJ990_bKP_mcJ4FTZYOSo228dcok", "driveUrl": "https://drive.google.com/file/d/1rQ0NoJ990_bKP_mcJ4FTZYOSo228dcok/view", "type": "document", "titleEn": "D3S3: Formation of EBs and AHL (Bilingual)", "titleHi": "D3S3: EB एवं AHL निर्माण प्रक्रिया (द्विभाषी)" },
+        { "id": "14kLk2k9bG7AHDHlqWAA99ssE8y-BpTVN", "driveUrl": "https://drive.google.com/file/d/14kLk2k9bG7AHDHlqWAA99ssE8y-BpTVN/view", "type": "document", "titleEn": "D3S4: Method of Approaching Households (Hindi)", "titleHi": "D3S4: परिवारों से संपर्क करने की विधि (हिन्दी)" }
+      ]
+    }
+  ],
+  "officialPortals": [
+    {
+      "id": "portal-main",
+      "badgeEn": "Main Census Website",
+      "badgeHi": "मुख्य जनगणना वेबसाइट",
+      "titleEn": "Census of India — Official ORGI Portal",
+      "titleHi": "भारत की जनगणना — आधिकारिक मुख्य पोर्टल",
+      "descriptionEn": "Official website of the Office of the Registrar General & Census Commissioner, India (MHA) for Census 2027 notifications, manuals, guidelines & public help.",
+      "descriptionHi": "गृह मंत्रालय एवं भारत के महारजिस्ट्रार व जनगणना आयुक्त कार्यालय की मुख्य वेबसाइट — जनगणना 2027 के परिपत्र, नियमावली एवं सहायता जानकारी हेतु।",
+      "url": "https://censusindia.gov.in/",
+      "ctaEn": "Open censusindia.gov.in",
+      "ctaHi": "censusindia.gov.in खोलें"
+    },
+    {
+      "id": "portal-cmms",
+      "badgeEn": "Charge Officer & Admin Portal",
+      "badgeHi": "चार्ज अधिकारी एवं प्रबंधन पोर्टल",
+      "titleEn": "CMMS — Census Management & Monitoring System",
+      "titleHi": "CMMS — जनगणना प्रबंधन एवं निगरानी पोर्टल",
+      "descriptionEn": "Official Government of India portal for Charge Officers, Supervisors & authorized officials to manage HLB/EB blocks, field staff, and real-time paperless Census 2027 monitoring.",
+      "descriptionHi": "चार्ज अधिकारियों, पर्यवेक्षकों एवं अधिकृत कर्मियों हेतु आधिकारिक पोर्टल — वार्ड/ब्लॉक आवंटन, प्रगणक प्रबंधन और लाइव डिजिटल निगरानी के लिए।",
+      "url": "https://census.gov.in/",
+      "ctaEn": "Open CMMS (census.gov.in)",
+      "ctaHi": "CMMS पोर्टल खोलें"
+    },
+    {
+      "id": "portal-se",
+      "badgeEn": "Citizen Self-Enumeration",
+      "badgeHi": "नागरिक स्व-गणना पोर्टल",
+      "titleEn": "Census 2027 Self-Enumeration (SE) Portal",
+      "titleHi": "जनगणना 2027 स्व-गणना (Self-Enumeration) पोर्टल",
+      "descriptionEn": "Official web facility enabling citizens and households to submit their Census details online prior to enumerator visits and generate an SE Reference ID.",
+      "descriptionHi": "नागरिकों द्वारा प्रगणक के आने से पूर्व ऑनलाइन पारिवारिक विवरण दर्ज करने और SE रेफरेंस आईडी प्राप्त करने का आधिकारिक पोर्टल।",
+      "url": "https://se.census.gov.in/",
+      "ctaEn": "Open se.census.gov.in",
+      "ctaHi": "se.census.gov.in खोलें"
+    }
+  ],
+  "cinematicMoments": [
+    {
+      "id": "1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi",
+      "driveUrl": "https://drive.google.com/file/d/1nhzVE3nb1FXVvlJGqh6t1z-Sgb2FyMdi/view",
+      "photoUrl": "assets/training-batch-group.jpg",
+      "type": "image",
+      "category": "training",
+      "batch": "Training Batches",
+      "titleEn": "Census 2027 Training Batches — Group Photograph",
+      "titleHi": "जनगणना 2027 प्रशिक्षण बैच — सामूहिक छायाचित्र",
+      "captionEn": "Municipal Commissioner Mr. Umesh Bharti with Master Trainers, Supervisors and Enumerators outside the training center.",
+      "captionHi": "प्रशिक्षण केंद्र के बाहर नगर आयुक्त श्री उमेश भारती जी, मास्टर ट्रेनर्स, पर्यवेक्षक एवं प्रगणकों का सामूहिक चित्र।",
+      "date": "Nov – Dec 2026"
+    },
+    {
+      "id": "14UTpTuDzgL8_G4xa7bEdlZjXzdKSttRb",
+      "driveUrl": "https://drive.google.com/file/d/14UTpTuDzgL8_G4xa7bEdlZjXzdKSttRb/view",
+      "photoUrl": "assets/nagar-aayukt-congrats-pag.jpg",
+      "type": "image",
+      "category": "officers",
+      "titleEn": "Congratulations to Nagar Aayukt Mr. Umesh Bharti — Successful Training Felicitation",
+      "titleHi": "सफल प्रशिक्षण पर नगर आयुक्त महोदय श्री उमेश भारती जी का पाग व अंगवस्त्र से अभिनंदन",
+      "captionEn": "Warm congratulations & traditional Mithila Pag felicitation for Municipal Commissioner Mr. Umesh Bharti on the successful execution of Census 2027 training batches.",
+      "captionHi": "जनगणना 2027 प्रशिक्षण बैचों के सफल आयोजन पर नगर आयुक्त महोदय श्री उमेश भारती जी को मिथिला पाग, अंगवस्त्र एवं केक के साथ हार्दिक बधाई।",
+      "date": "Training Success Moment"
+    },
+    {
+      "id": "11k5Sx82RWg9HVqLqIruxJNUjEXFW0JcH",
+      "driveUrl": "https://drive.google.com/file/d/11k5Sx82RWg9HVqLqIruxJNUjEXFW0JcH/view",
+      "photoUrl": "assets/nagar-aayukt-congrats-bouquet.jpg",
+      "type": "image",
+      "category": "officers",
+      "titleEn": "Bouquet Felicitation — Congratulations to Nagar Aayukt Mr. Umesh Bharti",
+      "titleHi": "पुष्पगुच्छ भेंट — नगर आयुक्त महोदय श्री उमेश भारती जी को सफल आयोजन की बधाई",
+      "captionEn": "Nagar Nigam Madhubani officials presenting a bouquet of congratulations to Municipal Commissioner Mr. Umesh Bharti.",
+      "captionHi": "नगर निगम मधुबनी कार्यालय में नगर आयुक्त महोदय श्री उमेश भारती जी को सफल प्रशिक्षण हेतु पुष्पगुच्छ भेंट कर बधाई।",
+      "date": "Celebration Moment"
+    },
+    { "id": "1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Training Session — Clip 01", "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र — वीडियो 01", "captionEn": "Nagar Nigam Madhubani Census 2027 Phase-II Training (30 Nov – 02 Dec 2026).", "captionHi": "नगर निगम मधुबनी जनगणना 2027 चरण-II प्रशिक्षण सत्र (30 नवम्बर – 02 दिसम्बर 2026)।", "date": "02 Dec 2026 • 14:04", "driveUrl": "https://drive.google.com/file/d/1HHWyrVNwe8x7uPpdDvZgTfxjFOTZCP-6/view" },
+    { "id": "16qq2RZlJZo03uH8FVMvxiopDehdAGgly", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Training Session — Clip 02", "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र — वीडियो 02", "captionEn": "Master Trainer briefing & digital enumeration workflow orientation.", "captionHi": "मास्टर ट्रेनर द्वारा डिजिटल जनगणना कार्यप्रणाली का मार्गदर्शन।", "date": "02 Dec 2026 • 14:06", "driveUrl": "https://drive.google.com/file/d/16qq2RZlJZo03uH8FVMvxiopDehdAGgly/view" },
+    { "id": "1gb968kP8lR4x12-bC-SHCDREGXa42I1y", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Training Session — Clip 03", "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र — वीडियो 03", "captionEn": "Interactive classroom Q&A and concept walkthrough.", "captionHi": "प्रशिक्षण कक्ष में संवादात्मक प्रश्नोत्तर एवं अवधारणा अभ्यास।", "date": "02 Dec 2026 • 14:07", "driveUrl": "https://drive.google.com/file/d/1gb968kP8lR4x12-bC-SHCDREGXa42I1y/view" },
+    { "id": "1kmiJ4qeYvkvRHkq2vpMh6SSkAX1oJoT-", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Training Session — Clip 04", "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र — वीडियो 04", "captionEn": "PE Mobile App & HLB block training demonstration.", "captionHi": "PE मोबाइल ऐप एवं HLB ब्लॉक मैपिंग का व्यावहारिक प्रदर्शन।", "date": "02 Dec 2026 • 14:12", "driveUrl": "https://drive.google.com/file/d/1kmiJ4qeYvkvRHkq2vpMh6SSkAX1oJoT-/view" },
+    { "id": "1II07Oen-OpybVJ1JC28dvR47UhSY1NTL", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Training Session — Clip 05", "titleHi": "बैच 1 एवं 2 प्रशिक्षण सत्र — वीडियो 05", "captionEn": "Supervisor & enumerator protocol drill.", "captionHi": "पर्यवेक्षक एवं प्रगणक प्रोटोकॉल अभ्यास सत्र।", "date": "02 Dec 2026 • 14:16", "driveUrl": "https://drive.google.com/file/d/1II07Oen-OpybVJ1JC28dvR47UhSY1NTL/view" },
+    { "id": "1qgxEJ0LBMIPeB_ccPwkgCuf1lMHLOpnu", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Afternoon Workshop — Clip 06", "titleHi": "बैच 1 एवं 2 अपराह्न कार्यशाला — वीडियो 06", "captionEn": "Afternoon practical session with Nagar Nigam Madhubani staff.", "captionHi": "नगर निगम मधुबनी कर्मियों के साथ अपराह्न व्यावहारिक सत्र।", "date": "02 Dec 2026 • 15:06", "driveUrl": "https://drive.google.com/file/d/1qgxEJ0LBMIPeB_ccPwkgCuf1lMHLOpnu/view" },
+    { "id": "1nL-B1D_R2F0mm7ay7PejBgWEzYKLrrBY", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Afternoon Workshop — Clip 07", "titleHi": "बैच 1 एवं 2 अपराह्न कार्यशाला — वीडियो 07", "captionEn": "Field case-study discussion & schedule accuracy tips.", "captionHi": "फील्ड केस-स्टडी चर्चा एवं सटीक प्रविष्टि मार्गदर्शन।", "date": "02 Dec 2026 • 15:09", "driveUrl": "https://drive.google.com/file/d/1nL-B1D_R2F0mm7ay7PejBgWEzYKLrrBY/view" },
+    { "id": "1CsQ0cqxqSlz9RmFoS7moOR72QaLhIKWS", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Afternoon Workshop — Clip 08", "titleHi": "बैच 1 एवं 2 अपराह्न कार्यशाला — वीडियो 08", "captionEn": "Hands-on exercise & participant feedback.", "captionHi": "व्यावहारिक अभ्यास एवं प्रतिभागियों से संवाद।", "date": "02 Dec 2026 • 15:10", "driveUrl": "https://drive.google.com/file/d/1CsQ0cqxqSlz9RmFoS7moOR72QaLhIKWS/view" },
+    { "id": "1Ys2bxWknz8Glahrwez5vlN4etfzduqVj", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Afternoon Workshop — Clip 09", "titleHi": "बैच 1 एवं 2 अपराह्न कार्यशाला — वीडियो 09", "captionEn": "Group simulation for household interviews.", "captionHi": "गृह-साक्षात्कार प्रक्रिया का समूह अभ्यास।", "date": "02 Dec 2026 • 15:12", "driveUrl": "https://drive.google.com/file/d/1Ys2bxWknz8Glahrwez5vlN4etfzduqVj/view" },
+    { "id": "1REOvNnlgR9HeoZNU-z_sjDyb69PoUwxc", "type": "video", "category": "training", "batch": "Batch 1 & 2", "titleEn": "Batch 1 & 2 Closing Recap — Clip 10", "titleHi": "बैच 1 एवं 2 समापन सत्र — वीडियो 10", "captionEn": "Batch 1 & 2 wrap-up & readiness assessment.", "captionHi": "बैच 1 एवं 2 समापन समीक्षा एवं दक्षता मूल्यांकन।", "date": "02 Dec 2026 • 15:14", "driveUrl": "https://drive.google.com/file/d/1REOvNnlgR9HeoZNU-z_sjDyb69PoUwxc/view" },
+
+    { "id": "1_-M9igmfCq0dElfG_QBhd7wKvGQkSi8E", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 01", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 01", "captionEn": "Census 2027 Phase-II Batch 3 & 4 Training (02 Dec – 05 Dec 2026).", "captionHi": "जनगणना 2027 चरण-II बैच 3 एवं 4 प्रशिक्षण (02 – 05 दिसम्बर 2026)।", "date": "05 Dec 2026 • 14:34", "driveUrl": "https://drive.google.com/file/d/1_-M9igmfCq0dElfG_QBhd7wKvGQkSi8E/view" },
+    { "id": "1liZ8J_kk7CfuEM3y9O82UYku3kdg_G_M", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 02", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 02", "captionEn": "Demographic & economic activity module walkthrough.", "captionHi": "जनसांख्यिकीय एवं आर्थिक कार्यकलाप मॉड्यूल प्रशिक्षण।", "date": "05 Dec 2026 • 14:38", "driveUrl": "https://drive.google.com/file/d/1liZ8J_kk7CfuEM3y9O82UYku3kdg_G_M/view" },
+    { "id": "1gQ3zedTH-S8rJbpB0U7WaGcRORyFjwXA", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 03", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 03", "captionEn": "Trainer demonstration on EB layout map preparation.", "captionHi": "प्रशिक्षकों द्वारा EB लेआउट मानचित्र निर्माण का प्रदर्शन।", "date": "05 Dec 2026 • 14:40", "driveUrl": "https://drive.google.com/file/d/1gQ3zedTH-S8rJbpB0U7WaGcRORyFjwXA/view" },
+    { "id": "1tLz0RRlVdwu43PUhzFwAuFdXkt482jMA", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 04", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 04", "captionEn": "Interactive doubt-resolution with ward supervisors.", "captionHi": "वार्ड पर्यवेक्षकों के साथ शंका-समाधान सत्र।", "date": "05 Dec 2026 • 14:47", "driveUrl": "https://drive.google.com/file/d/1tLz0RRlVdwu43PUhzFwAuFdXkt482jMA/view" },
+    { "id": "15rgBmZCsLZKOxrsou76HbIh6CiRdFndF", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 05", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 05", "captionEn": "Digital app data validation & security guidelines.", "captionHi": "डिजिटल ऐप डेटा सत्यापन एवं सुरक्षा दिशानिर्देश।", "date": "05 Dec 2026 • 14:52", "driveUrl": "https://drive.google.com/file/d/15rgBmZCsLZKOxrsou76HbIh6CiRdFndF/view" },
+    { "id": "1fz4PvwIfjFoDatALpZBJ4dOdN6LFNpBG", "type": "video", "category": "training", "batch": "Batch 3 & 4", "titleEn": "Batch 3 & 4 Training Session — Clip 06", "titleHi": "बैच 3 एवं 4 प्रशिक्षण सत्र — वीडियो 06", "captionEn": "Batch 3 & 4 concluding instructions & field readiness.", "captionHi": "बैच 3 एवं 4 समापन निर्देश एवं क्षेत्रीय तैयारी।", "date": "05 Dec 2026 • 14:54", "driveUrl": "https://drive.google.com/file/d/1fz4PvwIfjFoDatALpZBJ4dOdN6LFNpBG/view" },
+
+    { "id": "1uOEKJw-G2ie90sgKlcq5qkBdC3Y-KqLV", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 01", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 01", "captionEn": "Census 2027 Phase-II Batch 4 & 5 Training (07 Dec – 09 Dec 2026).", "captionHi": "जनगणना 2027 चरण-II बैच 4 एवं 5 प्रशिक्षण (07 – 09 दिसम्बर 2026)।", "date": "09 Dec 2026 • 14:48", "driveUrl": "https://drive.google.com/file/d/1uOEKJw-G2ie90sgKlcq5qkBdC3Y-KqLV/view" },
+    { "id": "1kBsI7w27pS_F-1OgYGHyebwP7IXL3J3h", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 02", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 02", "captionEn": "Migration & fertility questionnaire detailed briefing.", "captionHi": "प्रवासन एवं प्रजनन क्षमता प्रश्नावली का विस्तृत प्रशिक्षण।", "date": "09 Dec 2026 • 14:49", "driveUrl": "https://drive.google.com/file/d/1kBsI7w27pS_F-1OgYGHyebwP7IXL3J3h/view" },
+    { "id": "1SZ4Ahi4GZxQb9gdriydblc0nKsixJS-h", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 03", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 03", "captionEn": "Self-Enumeration (SE) portal & Enumerator Supervisor role.", "captionHi": "स्व-गणना (SE) पोर्टल एवं पर्यवेक्षक की भूमिका पर सत्र।", "date": "09 Dec 2026 • 14:50", "driveUrl": "https://drive.google.com/file/d/1SZ4Ahi4GZxQb9gdriydblc0nKsixJS-h/view" },
+    { "id": "1YLfYda_xLDAShTQA_B1vF1Z5LK1LAht9", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 04", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 04", "captionEn": "Revisional round & houseless enumeration protocol.", "captionHi": "पुनरीक्षण चक्र एवं बेघर जनगणना प्रोटोकॉल।", "date": "09 Dec 2026 • 14:52", "driveUrl": "https://drive.google.com/file/d/1YLfYda_xLDAShTQA_B1vF1Z5LK1LAht9/view" },
+    { "id": "1_cJEHCqOk5vvIgy3JcX6B_I3Bcd_lLRD", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 05", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 05", "captionEn": "Practical tablet & mobile form entry workshop.", "captionHi": "टैबलेट एवं मोबाइल फॉर्म प्रविष्टि कार्यशाला।", "date": "09 Dec 2026 • 14:53", "driveUrl": "https://drive.google.com/file/d/1_cJEHCqOk5vvIgy3JcX6B_I3Bcd_lLRD/view" },
+    { "id": "1qRHx8twt9fpuI5SaVNVPUFUiBmGQrWct", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 06", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 06", "captionEn": "Live mock drill & enumerator interaction.", "captionHi": "लाइव मॉक ड्रिल एवं प्रगणक संवाद।", "date": "09 Dec 2026 • 14:54", "driveUrl": "https://drive.google.com/file/d/1qRHx8twt9fpuI5SaVNVPUFUiBmGQrWct/view" },
+    { "id": "1dNK21eV7Z1Fcdr8q1FmY3iD_4IJpfdMb", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 07", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 07", "captionEn": "Household approach etiquette & civic communication.", "captionHi": "परिवारों से संपर्क एवं नागरिक संवाद कौशल।", "date": "09 Dec 2026 • 14:55", "driveUrl": "https://drive.google.com/file/d/1dNK21eV7Z1Fcdr8q1FmY3iD_4IJpfdMb/view" },
+    { "id": "1bdU5JjmmSz5W14ao2yMYrWxkmgiSuPNs", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 08", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 08", "captionEn": "Ward boundary verification & AHL checklist.", "captionHi": "वार्ड सीमा सत्यापन एवं AHL चेकलिस्ट प्रशिक्षण।", "date": "09 Dec 2026 • 14:57", "driveUrl": "https://drive.google.com/file/d/1bdU5JjmmSz5W14ao2yMYrWxkmgiSuPNs/view" },
+    { "id": "1YnIV9zSjJEhivmpme5xTih-w1Qcz6d2z", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Session — Clip 09", "titleHi": "बैच 4 एवं 5 प्रशिक्षण सत्र — वीडियो 09", "captionEn": "Batch evaluation & quality assurance briefing.", "captionHi": "बैच मूल्यांकन एवं गुणवत्ता आश्वासन ब्रीफिंग।", "date": "09 Dec 2026 • 14:58", "driveUrl": "https://drive.google.com/file/d/1YnIV9zSjJEhivmpme5xTih-w1Qcz6d2z/view" },
+    { "id": "1mAFqH2ZrVLKJmPpQC8y4UdgmjGJw68yW", "type": "video", "category": "training", "batch": "Batch 4 & 5", "titleEn": "Batch 4 & 5 Training Finale — Clip 10", "titleHi": "बैच 4 एवं 5 समापन सत्र — वीडियो 10", "captionEn": "Completion of Phase-II multi-batch training at Nagar Nigam Madhubani.", "captionHi": "नगर निगम मधुबनी में चरण-II के बहु-बैच प्रशिक्षण का सफल समापन।", "date": "09 Dec 2026 • 14:58", "driveUrl": "https://drive.google.com/file/d/1mAFqH2ZrVLKJmPpQC8y4UdgmjGJw68yW/view" },
+
+    { "id": "1qTTlVP2NxtlxQEG6MktgdB6mTlkBB1E0", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 01", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 01", "captionEn": "Starting phase operations & coordination at Nagar Nigam Madhubani (25 Mar 2026).", "captionHi": "नगर निगम मधुबनी में प्रारंभिक चरण की तैयारियाँ एवं क्षेत्रीय कार्य (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1qTTlVP2NxtlxQEG6MktgdB6mTlkBB1E0/view" },
+    { "id": "1lxY-Tswrc7oZjSjGHZuhmOh1Kdr36Qi_", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 02", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 02", "captionEn": "Starting phase activities documented on-site (25 Mar 2026).", "captionHi": "प्रारंभिक चरण की क्षेत्रीय गतिविधियाँ (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1lxY-Tswrc7oZjSjGHZuhmOh1Kdr36Qi_/view" },
+    { "id": "1ohQZYo9ePVhPLBnZ-mz-aFjxk1sI7byW", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 03", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 03", "captionEn": "Ward-level field preparation & team briefing (25 Mar 2026).", "captionHi": "वार्ड-स्तरीय तैयारी एवं टीम ब्रीफिंग (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1ohQZYo9ePVhPLBnZ-mz-aFjxk1sI7byW/view" },
+    { "id": "1ZEYyI34EhXNg1Ie3xOPXQ_Y4JI0PyZxk", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 04", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 04", "captionEn": "Census 2027 foundational field mobilization (25 Mar 2026).", "captionHi": "जनगणना 2027 की प्रारंभिक क्षेत्रीय मुहिम (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1ZEYyI34EhXNg1Ie3xOPXQ_Y4JI0PyZxk/view" },
+    { "id": "1yADAw79Cowu_hho0nPDOpnGpqQzNR5f6", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 05", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 05", "captionEn": "On-ground Census preparation & supervision clip (25 Mar 2026).", "captionHi": "धरातल पर जनगणना तैयारी एवं पर्यवेक्षण (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1yADAw79Cowu_hho0nPDOpnGpqQzNR5f6/view" },
+    { "id": "1Gr-PPwL6kVY_nnyAqTJZqI6PmI-obZ66", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 06", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 06", "captionEn": "Municipal ward coordination moment (25 Mar 2026).", "captionHi": "नगर निगम वार्ड समन्वय झलक (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1Gr-PPwL6kVY_nnyAqTJZqI6PmI-obZ66/view" },
+    { "id": "1xXax_LFQrqV2zxUgaTHnHjn1ck6iwLeT", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 07", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 07", "captionEn": "Field exercise & coordination documentation (25 Mar 2026).", "captionHi": "क्षेत्रीय अभ्यास एवं समन्वय अभिलेखीकरण (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1xXax_LFQrqV2zxUgaTHnHjn1ck6iwLeT/view" },
+    { "id": "1VisDB5FWjT0cPq9Ub6_4_ca2PIMcT9HY", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 08", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 08", "captionEn": "Team execution & community interaction (25 Mar 2026).", "captionHi": "टीम क्रियान्वयन एवं नागरिक संवाद (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1VisDB5FWjT0cPq9Ub6_4_ca2PIMcT9HY/view" },
+    { "id": "1GrcEHc1duQ0fqdrd1jg4ZEIv61vm01P5", "type": "video", "category": "phases", "titleEn": "Phase 01 Field & Prep Chronicle — Clip 09", "titleHi": "प्रारंभिक चरण क्षेत्रीय दस्तावेज़ — वीडियो 09", "captionEn": "Starting phase wrap-up documentation (25 Mar 2026).", "captionHi": "प्रारंभिक चरण समापन दस्तावेज़ (25 मार्च 2026)।", "date": "25 Mar 2026", "driveUrl": "https://drive.google.com/file/d/1GrcEHc1duQ0fqdrd1jg4ZEIv61vm01P5/view" },
+    {
+      "id": "moment-sample-3",
+      "type": "image",
+      "category": "logistics",
+      "titleEn": "Census Kit Distribution & Material Handover Desk",
+      "titleHi": "जनगणना किट वितरण एवं सामग्री लेना-देना पटल",
+      "captionEn": "Systematic handover of enumerator bags, official ID cards, layout registers, and field accessories.",
+      "captionHi": "प्रगणक बैग, पहचान पत्र, लेआउट रजिस्टर एवं फील्ड सामग्री का व्यवस्थित वितरण और अभिलेख संधारण।",
+      "date": "Logistics Phase",
+      "driveUrl": ""
+    },
+    {
+      "id": "moment-sample-4",
+      "type": "image",
+      "category": "officers",
+      "titleEn": "District Magistrate Review & Field Inspection",
+      "titleHi": "जिला पदाधिकारी द्वारा समीक्षा बैठक एवं स्थल निरीक्षण",
+      "captionEn": "Senior district leadership reviewing ward progress and interacting with field enumerators on-site.",
+      "captionHi": "वरीय जिला अधिकारियों द्वारा वार्ड प्रगति की समीक्षा एवं फील्ड में प्रगणकों से प्रत्यक्ष संवाद।",
+      "date": "Inspection Moment",
+      "driveUrl": ""
+    },
+    {
+      "id": "moment-sample-5",
+      "type": "image",
+      "category": "janUpyogi",
+      "titleEn": "Jan Upyogi Karya — Mithila Heritage & Urban Works",
+      "titleHi": "जन-उपयोगी कार्य — मिथिला सौंदर्यीकरण एवं शहरी विकास",
+      "captionEn": "Pond ghat restoration, LED street illumination, and Mithila art corridors transforming Nagar Nigam Madhubani.",
+      "captionHi": "तालाब घाट जीर्णोद्धार, एलईडी प्रकाश व्यवस्था और मिथिला कला से संवरता नगर निगम मधुबनी।",
+      "date": "Public Welfare",
+      "driveUrl": ""
+    }
+  ]
+}
